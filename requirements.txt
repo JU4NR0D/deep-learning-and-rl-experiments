@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn
+torch
+torchvision
+optuna
+scikit-learn
+pettingzoo[classic]
